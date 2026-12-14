@@ -7,7 +7,7 @@
       "type": "oras",
       "repo": "ghcr",
       "rel": "artifacts/com/github/lennartkoehler/dolphin",
-      "oci-ref": "ghcr.io/maxoblaender/dolphin/artifacts/com/github/lennartkoehler/dolphin"
+      "oci-ref": "ghcr.io/maxoblaender/dolphin"
     }
   ],
   "maintainer": {
